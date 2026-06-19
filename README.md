@@ -11,6 +11,15 @@ Audio API, so there are no asset files to download.
 
 ![style: monochrome silhouette](https://img.shields.io/badge/style-monochrome%20silhouette-111) ![engine: three.js](https://img.shields.io/badge/engine-three.js-111) ![audio: procedural](https://img.shields.io/badge/audio-procedural-111)
 
+## Screenshots
+
+| The opening clearing | The crate puzzle & blade | The light at the end |
+| --- | --- | --- |
+| ![opening](media/opening.png) | ![crate puzzle](media/crate-puzzle.png) | ![the light](media/the-light.png) |
+
+> These frames are rendered from the actual level geometry and palette. The live
+> in-browser build adds animation, true 3D parallax/fog, particles and sound.
+
 ## Play
 
 The game loads three.js from a CDN, and browsers only allow ES‑module loading
