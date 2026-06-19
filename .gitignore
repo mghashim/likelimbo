@@ -1,0 +1,8 @@
+# dependencies (the game loads three.js from a CDN; nothing to install)
+node_modules/
+
+# editor / OS noise
+.DS_Store
+*.log
+.vscode/
+.idea/

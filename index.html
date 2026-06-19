@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>LIKELIMBO — an atmospheric puzzle platformer</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- three.js is loaded from a CDN via an import map (needs an internet connection) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <!-- Heads-up display -->
+    <div id="hud" class="hud">
+      <div id="hint" class="hint"></div>
+      <div id="deaths" class="deaths">deaths: 0</div>
+    </div>
+
+    <!-- Title / start screen -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-inner">
+        <h1 class="title">LIKELIMBO</h1>
+        <p class="subtitle">uncertain, in shadow</p>
+        <div class="controls">
+          <div><kbd>&larr;</kbd> <kbd>&rarr;</kbd> or <kbd>A</kbd> <kbd>D</kbd> — move</div>
+          <div><kbd>Space</kbd> / <kbd>W</kbd> / <kbd>&uarr;</kbd> — jump</div>
+          <div><kbd>R</kbd> — restart from last checkpoint</div>
+        </div>
+        <button id="start-btn" class="start-btn">enter the forest</button>
+        <p class="warn">requires an internet connection to load three.js · turn up your volume</p>
+      </div>
+    </div>
+
+    <!-- Loading / error states -->
+    <div id="loader" class="loader hidden">
+      <div class="spinner"></div>
+      <div class="loader-text">waking the forest…</div>
+    </div>
+    <div id="fatal" class="fatal hidden"></div>
+
+    <!-- You win -->
+    <div id="win" class="overlay win hidden">
+      <div class="overlay-inner">
+        <h1 class="title">you found the light</h1>
+        <p class="subtitle" id="win-stats"></p>
+        <button id="restart-btn" class="start-btn">wander again</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
